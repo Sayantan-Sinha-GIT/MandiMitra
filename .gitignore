@@ -26,6 +26,7 @@ apps/mobile/.flutter-plugins-dependencies
 apps/mobile/android/.gradle/
 apps/mobile/android/local.properties
 apps/mobile/android/app/build/
+apps/mobile/android/app/google-services.json
 *.iml
 .DS_Store
 Thumbs.db
