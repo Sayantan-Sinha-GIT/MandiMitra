@@ -2,9 +2,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:mandimitra_app/core/domain_logic.dart';
 import 'package:mandimitra_app/main.dart';
+import 'package:mandimitra_app/services/api_client.dart';
 import 'package:mandimitra_app/services/offline_queue.dart';
 
 void main() {
+  test('MandiApiClient defaults to live production endpoint', () {
+    final client = MandiApiClient();
+    expect(client.baseUrl, 'https://mandimitra.srimantasutapa123.workers.dev');
+  });
+
   test('MobileDomainLogic computes minimum bid increments and pooling savings accurately', () {
     expect(
       MobileDomainLogic.minimumNextBid(

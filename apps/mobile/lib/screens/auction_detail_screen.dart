@@ -48,7 +48,11 @@ class _AuctionDetailScreenState extends State<AuctionDetailScreen> {
     });
     try {
       if (widget.api.accessToken == null) {
-        await widget.api.demoLogin('buyer');
+        if (!mounted) return;
+        setState(() {
+          _statusMsg = 'Sign in on the Account tab with your Email OTP before placing a live bid.';
+        });
+        return;
       }
       final res = await widget.api.postJson(
         '/api/v1/listings/${widget.listing['id']}/bids',

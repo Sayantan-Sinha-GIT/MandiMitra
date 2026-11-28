@@ -15,7 +15,7 @@ class MandiApiClient {
   })  : baseUrl = baseUrl ??
             const String.fromEnvironment(
               'API_BASE_URL',
-              defaultValue: 'http://10.0.2.2:8787',
+              defaultValue: 'https://mandimitra.srimantasutapa123.workers.dev',
             ),
         queue = queue ?? OfflineActionQueue();
 
@@ -105,64 +105,47 @@ class MandiApiClient {
     return synced;
   }
 
-  Future<Map<String, dynamic>> demoLogin(String role) async {
-    final res = await postJson('/api/v1/auth/demo-login', {'role': role});
+  Future<Map<String, dynamic>> requestEmailOtp({
+    required String email,
+    String role = 'buyer',
+  }) async {
+    return postJson('/api/v1/auth/otp/request', {
+      'email': email.trim(),
+      'role': role,
+    });
+  }
+
+  Future<Map<String, dynamic>> verifyEmailOtp({
+    required String email,
+    required String code,
+    String role = 'buyer',
+  }) async {
+    final res = await postJson('/api/v1/auth/otp/verify', {
+      'email': email.trim(),
+      'code': code.trim(),
+      'role': role,
+      'deviceLabel': 'MandiMitra Android APK',
+    });
     final user = Map<String, dynamic>.from(res['user'] as Map);
     await saveSession(res['accessToken'] as String, user);
     return user;
   }
 
-  static List<Map<String, dynamic>> offlineDemoListings() => [
-        {
-          'id': 'lst-onion-live',
-          'crop_name': 'Red Onion',
-          'variety': 'Bhima Super Nashik Red',
-          'grade': 'A',
-          'available_qty': 85,
-          'unit': 'quintal',
-          'pickup_district': 'Nashik',
-          'pickup_state': 'Maharashtra',
-          'sale_mode': 'open_auction',
-          'reserve_price': 2450,
-          'min_increment': 50,
-          'current_highest_bid': 2600,
-          'status': 'live',
-          'farmer_name': 'Rameshwar Patil (Sahyadri FPO)',
-          'bid_count': 2,
-        },
-        {
-          'id': 'lst-tomato-snipe',
-          'crop_name': 'Vine Tomato',
-          'variety': 'Abhinav Hybrid Vine',
-          'grade': 'A',
-          'available_qty': 48,
-          'unit': 'quintal',
-          'pickup_district': 'Nashik',
-          'pickup_state': 'Maharashtra',
-          'sale_mode': 'open_auction',
-          'reserve_price': 2900,
-          'min_increment': 50,
-          'current_highest_bid': 3050,
-          'status': 'live',
-          'farmer_name': 'Kavita Shinde',
-          'bid_count': 2,
-        },
-        {
-          'id': 'lst-mango-fixed',
-          'crop_name': 'Alphonso Mango',
-          'variety': 'Devgad Alphonso',
-          'grade': 'GI-A1',
-          'available_qty': 30,
-          'unit': 'quintal',
-          'pickup_district': 'Ratnagiri',
-          'pickup_state': 'Maharashtra',
-          'sale_mode': 'fixed_price',
-          'reserve_price': 6800,
-          'min_increment': 0,
-          'current_highest_bid': null,
-          'status': 'live',
-          'farmer_name': 'Rameshwar Patil',
-          'bid_count': 0,
-        },
-      ];
+  Future<Map<String, dynamic>> switchRole(String role) async {
+    final res = await postJson('/api/v1/auth/role', {'role': role});
+    final user = Map<String, dynamic>.from(res['user'] as Map);
+    await saveSession(res['accessToken'] as String, user);
+    return user;
+  }
+
+  Future<void> signOut() async {
+    try {
+      if (accessToken != null) {
+        await postJson('/api/v1/auth/logout', {});
+      }
+    } catch (_) {
+      // Clear local credentials even if offline
+    }
+    await clearSession();
+  }
 }

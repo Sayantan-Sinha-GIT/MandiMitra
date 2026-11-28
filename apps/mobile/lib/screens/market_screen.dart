@@ -39,7 +39,7 @@ class _MarketScreenState extends State<MarketScreen> {
     } catch (_) {
       if (!mounted) return;
       setState(() {
-        _listings = MandiApiClient.offlineDemoListings();
+        _listings = [];
         _offlineFallback = true;
         _loading = false;
       });
@@ -72,7 +72,7 @@ class _MarketScreenState extends State<MarketScreen> {
                 borderRadius: BorderRadius.circular(14),
               ),
               child: const Text(
-                'Offline Snapshot Mode — showing cached regional lots. Bids queue automatically until online.',
+                'Unable to reach live exchange right now. Pull down to refresh when connection returns.',
                 style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
               ),
             ),
