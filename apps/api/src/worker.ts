@@ -60,7 +60,7 @@ export class AuctionRoomDO {
   }
 }
 
-let migrationsPromise: Promise<void> | null = null;
+let bootstrapped = false;
 
 export default {
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
@@ -71,55 +71,67 @@ export default {
       });
     }
 
-    const db = createNeonDb(env.DATABASE_URL);
-    if (!migrationsPromise) {
-      migrationsPromise = runMigrations(db)
-        .then(() =>
-          env.ENABLE_STAGING_FIXTURES === 'true' ? seedDemoDatabase(db, false) : seedCatalogReference(db)
-        )
-        .then(() => undefined);
-    }
-    await migrationsPromise;
+    try {
+      const url = new URL(request.url);
+      const isApiOrSys =
+        url.pathname.startsWith('/api/') ||
+        url.pathname === '/health' ||
+        url.pathname === '/.well-known/security.txt' ||
+        url.pathname === '/robots.txt' ||
+        url.pathname === '/sitemap.xml';
 
-    const url = new URL(request.url);
-    // Forward SSE stream subscriptions directly to Durable Object when available
-    if (request.method === 'GET' && /^\/api\/v1\/auctions\/[^/]+\/stream$/.test(url.pathname) && env.AUCTION_ROOMS) {
-      const listingId = url.pathname.split('/')[4] || 'default';
-      const stub = env.AUCTION_ROOMS.get(env.AUCTION_ROOMS.idFromName(listingId));
-      return stub.fetch(request);
-    }
+      // Serve built static SPA + assets immediately from Edge ASSETS without opening DB calls
+      if (!isApiOrSys && env.ASSETS) {
+        return env.ASSETS.fetch(request);
+      }
 
-    const isApiOrSys =
-      url.pathname.startsWith('/api/') ||
-      url.pathname === '/health' ||
-      url.pathname === '/.well-known/security.txt' ||
-      url.pathname === '/robots.txt' ||
-      url.pathname === '/sitemap.xml';
+      // Forward SSE stream subscriptions directly to Durable Object when available
+      if (request.method === 'GET' && /^\/api\/v1\/auctions\/[^/]+\/stream$/.test(url.pathname) && env.AUCTION_ROOMS) {
+        const listingId = url.pathname.split('/')[4] || 'default';
+        const stub = env.AUCTION_ROOMS.get(env.AUCTION_ROOMS.idFromName(listingId));
+        return stub.fetch(request);
+      }
 
-    if (!isApiOrSys && env.ASSETS) {
-      return env.ASSETS.fetch(request);
-    }
-
-    const hub = new LocalEventHub();
-    const publisher = {
-      async publishAuctionEvent(event: RealtimeAuctionEvent) {
-        await hub.publishAuctionEvent(event);
-        if (env.AUCTION_ROOMS) {
-          const stub = env.AUCTION_ROOMS.get(env.AUCTION_ROOMS.idFromName(event.listingId));
-          await stub.fetch(
-            new Request('https://do.internal/broadcast', {
-              method: 'POST',
-              headers: { 'content-type': 'application/json' },
-              body: JSON.stringify(event),
-            })
-          );
+      const db = createNeonDb(env.DATABASE_URL);
+      if (!bootstrapped) {
+        // Single-query schema readiness check stays well under Cloudflare Free Plan's 50 subrequest cap
+        try {
+          await db.query('SELECT key FROM platform_settings LIMIT 1');
+        } catch {
+          await runMigrations(db);
+          await (env.ENABLE_STAGING_FIXTURES === 'true' ? seedDemoDatabase(db, false) : seedCatalogReference(db));
         }
-      },
-      subscribeAuction: hub.subscribeAuction.bind(hub),
-    };
+        bootstrapped = true;
+      }
 
-    const app = createApiApp({ db, env, realtime: publisher, r2Bucket: env.PRODUCE_BUCKET });
-    return app.fetch(request, env);
+      const hub = new LocalEventHub();
+      const publisher = {
+        async publishAuctionEvent(event: RealtimeAuctionEvent) {
+          await hub.publishAuctionEvent(event);
+          if (env.AUCTION_ROOMS) {
+            const stub = env.AUCTION_ROOMS.get(env.AUCTION_ROOMS.idFromName(event.listingId));
+            await stub.fetch(
+              new Request('https://do.internal/broadcast', {
+                method: 'POST',
+                headers: { 'content-type': 'application/json' },
+                body: JSON.stringify(event),
+              })
+            );
+          }
+        },
+        subscribeAuction: hub.subscribeAuction.bind(hub),
+      };
+
+      const app = createApiApp({ db, env, realtime: publisher, r2Bucket: env.PRODUCE_BUCKET });
+      return await app.fetch(request, env);
+    } catch (err) {
+      return new Response(
+        JSON.stringify({
+          error: err instanceof Error ? err.message : 'Unexpected Worker error',
+        }),
+        { status: 500, headers: { 'content-type': 'application/json' } }
+      );
+    }
   },
 
   async scheduled(_controller: unknown, env: WorkerEnv): Promise<void> {
