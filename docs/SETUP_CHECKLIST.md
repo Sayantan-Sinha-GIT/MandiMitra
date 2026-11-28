@@ -42,5 +42,5 @@ Follow these numbered steps only when you are ready to connect live cloud servic
 2. **Cloudflare Turnstile (Free Anti-Bot)**: In [dash.cloudflare.com](https://dash.cloudflare.com/) -> **Turnstile**, add a free widget for your Workers domain and set `TURNSTILE_SITE_KEY` + `TURNSTILE_SECRET_KEY`.
 3. **Custom Domain Email Deliverability (Brevo SPF/DKIM/DMARC)**: Sending via a free `@gmail.com` sender works for test OTPs, while a custom domain verified with Brevo DKIM + DMARC avoids ISP spam filters at high volume.
 
-## 8. Android Play Store Publishing (Optional One-Time Fee)
-See `docs/PLAY_STORE_READINESS.md` for Play Data Safety answers, release keystore backup instructions, privacy/deletion URLs, and APK download distribution via GitHub Releases.
+## 8. Direct Android APK Distribution
+Android builds distribute directly as an APK via `/mobile` and GitHub Releases (`v1.0.0`) with zero app-store fee requirements. Always keep your Android signing keystore backed up safely offline so future APK releases preserve seamless in-place updates.

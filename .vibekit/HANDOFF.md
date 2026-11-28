@@ -9,5 +9,4 @@
 ## Operational Docs
 - Owner daily operations & free-tier monitoring: [OWNER_GUIDE.md](docs/OWNER_GUIDE.md)
 - External keys & Razorpay/Turnstile/Agmarknet setup: [SETUP_CHECKLIST.md](docs/SETUP_CHECKLIST.md)
-- Play Store submission package: [PLAY_STORE_READINESS.md](docs/PLAY_STORE_READINESS.md)
 - Incident runbooks, load test & restore drill: [RUNBOOKS.md](docs/RUNBOOKS.md)

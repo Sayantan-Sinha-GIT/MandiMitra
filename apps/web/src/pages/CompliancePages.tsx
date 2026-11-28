@@ -138,7 +138,7 @@ export function DeleteAccountPage() {
   };
 
   return (
-    <LegalShell kicker="ACCOUNT ERASURE &amp; PLAY STORE COMPLIANCE" title="Request Account &amp; Data Deletion" updated="2026-11-28">
+    <LegalShell kicker="ACCOUNT ERASURE &amp; DPDP PRIVACY RIGHTS" title="Request Account &amp; Data Deletion" updated="2026-11-28">
       {status && (
         <div className="flex items-center gap-2 rounded-[2px] border border-[var(--border-accent)] bg-[var(--bg-surface)] p-4 text-sm text-[var(--accent-bright)]">
           <CheckCircle size={18} weight="fill" />
