@@ -1,0 +1,590 @@
+{
+    "kitVersion":  "2.0.0",
+    "installedAt":  "2026-11-28T10:42:11.1411138+05:30",
+    "kitSource":  "VibeKit",
+    "adapters":  [
+                     "all"
+                 ],
+    "files":  [
+                  {
+                      "path":  "core/AUTONOMOUS_QA.md",
+                      "mode":  "owned",
+                      "sha256":  "eba94fbf773b65efc9576b17d66234fbc3eeb5ca2391f39842eb11061e6a6d33"
+                  },
+                  {
+                      "path":  "core/CAPABILITIES.md",
+                      "mode":  "owned",
+                      "sha256":  "0d3bb080f6021852e9df18daec9c52b957d2eafa94ffd94f9a39be06e38c9e81"
+                  },
+                  {
+                      "path":  "core/QUALITY_STANDARD.md",
+                      "mode":  "owned",
+                      "sha256":  "c0e95c94e527dda0c29e66ca9e3c360756894b713a9a9bdee186c75246af339e"
+                  },
+                  {
+                      "path":  "core/RULES.md",
+                      "mode":  "owned",
+                      "sha256":  "47abb667bec7fd89ad243e4002c9a3c2702d577be2bbfda65f75aa53e98fd283"
+                  },
+                  {
+                      "path":  "core/SECURITY.md",
+                      "mode":  "owned",
+                      "sha256":  "71f2d7d85923db061ade5bf6b847d1115b559f4476183c566e4207e2fb91a9cb"
+                  },
+                  {
+                      "path":  "core/STACK_DETECTION.md",
+                      "mode":  "owned",
+                      "sha256":  "8b304d1ef56746d011719982796108e4599f30b6914af7acb5902b0ff533719c"
+                  },
+                  {
+                      "path":  "core/STATE_PROTOCOL.md",
+                      "mode":  "owned",
+                      "sha256":  "eb653e516a0e9d325e77f0494e40b21e6745ace958f91975e66b1f2aa24f5c1a"
+                  },
+                  {
+                      "path":  "core/UI_UX_PREFERENCES.md",
+                      "mode":  "owned",
+                      "sha256":  "b77e75849861c234b6e01939a7e99cf024044f43e21625b653ec0fd982021063"
+                  },
+                  {
+                      "path":  "core/WORKFLOW.md",
+                      "mode":  "owned",
+                      "sha256":  "e5f1e1c4b703633896debd676ff82b4bcc0cf577165cf2a92944fb7c4a27022c"
+                  },
+                  {
+                      "path":  "core/roles/architect-lead.md",
+                      "mode":  "owned",
+                      "sha256":  "6f1184b5947c19ce87ed73f7eaf850a130766d4651ab00564145a0da233b3be4"
+                  },
+                  {
+                      "path":  "core/roles/backend-engineer.md",
+                      "mode":  "owned",
+                      "sha256":  "16db31b78ec5fa134bc11e1f19d61176b2e1e89960c70c9303eb9fb730b6265b"
+                  },
+                  {
+                      "path":  "core/roles/creative-director.md",
+                      "mode":  "owned",
+                      "sha256":  "df38bf18e0ac1badc3f5121fcfac378fb7e038d3710c6c236712f83286a23679"
+                  },
+                  {
+                      "path":  "core/roles/product-engineer.md",
+                      "mode":  "owned",
+                      "sha256":  "b2c978ae1f227323212257dd34322e6fa1bd51db86d4df4740b438b1a4d14e98"
+                  },
+                  {
+                      "path":  "core/roles/qa-reviewer.md",
+                      "mode":  "owned",
+                      "sha256":  "45217c8ab53fa2db874e7e8ef7cc6f57d5dda42d48e8df095070ef2aaffc7b74"
+                  },
+                  {
+                      "path":  "core/roles/release-security.md",
+                      "mode":  "owned",
+                      "sha256":  "8988caf147a076b3b50592e0e6c6e1d35bea8d3733dd813662d7376411416ce8"
+                  },
+                  {
+                      "path":  "skills/backend-engineering/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "152d1e1a844fe62524bbd7cdcdb57ab31aa7fdb39057eb3f715351009e3be835"
+                  },
+                  {
+                      "path":  "skills/browser-verification/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "9017a357d7e90c25be8dd10e0b28ac428151cf08a0aa196b61c99d37a2de972c"
+                  },
+                  {
+                      "path":  "skills/build-from-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "115ff51bd5462c339309ea6e5dbbecefe358560182587602de14106477302724"
+                  },
+                  {
+                      "path":  "skills/chrome-devtools/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "205b12b6f7030bf3e632fca761eb7caf9480279516e02633404a70f31834ce49"
+                  },
+                  {
+                      "path":  "skills/cinematic-web-motion/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6d089288888f596e326234c8945fbe782fc19a387d94af5813d09355a154f5ec"
+                  },
+                  {
+                      "path":  "skills/cloud-service-recovery/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "c9fb2220565ca5b94bcba3dc4c3adee6cfc73f39fd9d55af2af6ace2d7b8cca2"
+                  },
+                  {
+                      "path":  "skills/debugging/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "659b88bd3bd03be42f44d7587c9e16bd035f8a2b2b795a798edd841b0b71ed7b"
+                  },
+                  {
+                      "path":  "skills/deployment/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "0bee44c1bb795070e7372aa54e0ed19fcd567e92ed7c5a7901fa459ecf9ebb89"
+                  },
+                  {
+                      "path":  "skills/feature-development/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "f06338a71694d61e77b8b5cae8e548ef6db979b2002cf508df71f239f73a37e6"
+                  },
+                  {
+                      "path":  "skills/frontend-design/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "de9e4dd49974444f5fa04fedda601d00a375e043d378b1feeece14c15b8cb519"
+                  },
+                  {
+                      "path":  "skills/github-deploy-debug/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "02eb86e82e27626d20ab20449a318aaead93a6826debc19677c5f04b0d69364f"
+                  },
+                  {
+                      "path":  "skills/improve-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "63b3966c6633265cc127a4ff267938561629e66a62dd9127d7eed2c28e836d85"
+                  },
+                  {
+                      "path":  "skills/production-readiness/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "cb7d9c5371a63321cddac86c4cb5d12d0a46f95a84549333ad6f56fdd7e0086a"
+                  },
+                  {
+                      "path":  "skills/project-planning/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "06184b5c0028fcf6937783f34e03f6858f127d010428bc3393285a0c4acf9a9d"
+                  },
+                  {
+                      "path":  "skills/project-resume/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "dcc4ca68d0186366fdf91dbf34c2a595db5973d3e4fcdaa0b9b4d59a1a399660"
+                  },
+                  {
+                      "path":  "skills/provider-onboarding/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6625000161fff9a8349636d292f950a438d04b6162b0139b559b47df5bdddb1b"
+                  },
+                  {
+                      "path":  "skills/provider-onboarding/references/cloudflare-brevo.txt",
+                      "mode":  "owned",
+                      "sha256":  "03956a680d7cd8a72733ca9c9057b2dabfc5d489354c3754d75b782b960c6ba2"
+                  },
+                  {
+                      "path":  "skills/quality-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "b8ac1dee78bc2ad23a65ce3b19e187a5738db6efb32fd2c65abce26fc7e15228"
+                  },
+                  {
+                      "path":  "skills/reference-ui-analysis/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "75ed09ef8b96b056f32873dbaa41eaa495146863d1b26b3b327b8f3d9f2b61d4"
+                  },
+                  {
+                      "path":  "skills/reference-ui-analysis/references/browser-layout-probe.js",
+                      "mode":  "owned",
+                      "sha256":  "6340da7322e4f3fea9e8347a3bd34f31ff3f4c42b2445b591423f460148be255"
+                  },
+                  {
+                      "path":  "skills/security-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "887d79b5e132181db358a18425fba8770df1a973c23d5403d66752c19114982f"
+                  },
+                  {
+                      "path":  "skills/sell-ready-website/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "09a6db28640a3a71d5c01d274e1c236dfb0031e7df18a5f38d0ac63f4caafc32"
+                  },
+                  {
+                      "path":  "CHECK_QUALITY_CASES.ps1",
+                      "mode":  "owned",
+                      "sha256":  "bdc63c7c30bfd8c6fe7425c116c830abd3d80627a4a6dcb539cbc7f5117531c9"
+                  },
+                  {
+                      "path":  "GLOBAL_RULE.txt",
+                      "mode":  "owned",
+                      "sha256":  "336cc7e55c19b8c5cc76e9854b14dd2a6bc17ad16cb90ead779dd9f628ff4223"
+                  },
+                  {
+                      "path":  "PLAYBOOK.txt",
+                      "mode":  "owned",
+                      "sha256":  "39a37f717a147f71f46bc7b35c67c259661d11809af789818c7d9a1378ed6dd8"
+                  },
+                  {
+                      "path":  "UI-UX Preferences.txt",
+                      "mode":  "owned",
+                      "sha256":  "3c8d23127ea32e4b4c30a30e0ea7f0a36084bad2ec5eb29ae8b9ac3a8bab7fea"
+                  },
+                  {
+                      "path":  "scripts/validation/check-quality.mjs",
+                      "mode":  "owned",
+                      "sha256":  "b058cf38e78f36b67e5a082091668667fea5d3ec40daa974aadfd14491b9daee"
+                  },
+                  {
+                      "path":  "scripts/validation/visual-qa-audit.mjs",
+                      "mode":  "owned",
+                      "sha256":  "717ae615684040ccd960beff129e8eb33f318c0edc7bb71320ba54dbb562c2a1"
+                  },
+                  {
+                      "path":  "AGENTS.md",
+                      "mode":  "owned",
+                      "sha256":  "a67dedd627655849619b0e71301dd5e2dab2a486e5b1851e8d9f208d98a9b953"
+                  },
+                  {
+                      "path":  "GEMINI.md",
+                      "mode":  "owned",
+                      "sha256":  "56410122b65505871700d35bf21b9a0761abc473bb11ac67f527889511d79404"
+                  },
+                  {
+                      "path":  ".agents/skills.json",
+                      "mode":  "owned",
+                      "sha256":  "8de88f1d52a63cd6cad11e86ea75660aabfcfa5c7ad8e12203a0aee37d8d2e53"
+                  },
+                  {
+                      "path":  ".agents/agents/flash-workhorse.md",
+                      "mode":  "owned",
+                      "sha256":  "41ea2b4605966b0acdc418c0879a93c0f44ac91d20a91aa19d15d20ee5e5cc3f"
+                  },
+                  {
+                      "path":  ".agents/agents/qa-surgeon.md",
+                      "mode":  "owned",
+                      "sha256":  "f4ed999d5ab54de70c68142ed7ab2b5c732c3af6c3a309e2fef97699f428d1c4"
+                  },
+                  {
+                      "path":  ".agents/agents/ui-beautifier.md",
+                      "mode":  "owned",
+                      "sha256":  "d77609901a48db12970d55126ef1b4b1658a53ce98d1d6d668086fac7728659a"
+                  },
+                  {
+                      "path":  ".agents/agents/workhorse.md",
+                      "mode":  "owned",
+                      "sha256":  "21b4999c37affd00884503738ecda5f8d8e8d603ebb211c53c84069c745d5423"
+                  },
+                  {
+                      "path":  ".agents/skills/backend-engineering/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "152d1e1a844fe62524bbd7cdcdb57ab31aa7fdb39057eb3f715351009e3be835"
+                  },
+                  {
+                      "path":  ".agents/skills/browser-verification/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "9017a357d7e90c25be8dd10e0b28ac428151cf08a0aa196b61c99d37a2de972c"
+                  },
+                  {
+                      "path":  ".agents/skills/build-from-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "115ff51bd5462c339309ea6e5dbbecefe358560182587602de14106477302724"
+                  },
+                  {
+                      "path":  ".agents/skills/chrome-devtools/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "205b12b6f7030bf3e632fca761eb7caf9480279516e02633404a70f31834ce49"
+                  },
+                  {
+                      "path":  ".agents/skills/cinematic-web-motion/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6d089288888f596e326234c8945fbe782fc19a387d94af5813d09355a154f5ec"
+                  },
+                  {
+                      "path":  ".agents/skills/cloud-service-recovery/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "c9fb2220565ca5b94bcba3dc4c3adee6cfc73f39fd9d55af2af6ace2d7b8cca2"
+                  },
+                  {
+                      "path":  ".agents/skills/debugging/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "659b88bd3bd03be42f44d7587c9e16bd035f8a2b2b795a798edd841b0b71ed7b"
+                  },
+                  {
+                      "path":  ".agents/skills/deployment/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "0bee44c1bb795070e7372aa54e0ed19fcd567e92ed7c5a7901fa459ecf9ebb89"
+                  },
+                  {
+                      "path":  ".agents/skills/feature-development/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "f06338a71694d61e77b8b5cae8e548ef6db979b2002cf508df71f239f73a37e6"
+                  },
+                  {
+                      "path":  ".agents/skills/frontend-design/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "de9e4dd49974444f5fa04fedda601d00a375e043d378b1feeece14c15b8cb519"
+                  },
+                  {
+                      "path":  ".agents/skills/github-deploy-debug/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "02eb86e82e27626d20ab20449a318aaead93a6826debc19677c5f04b0d69364f"
+                  },
+                  {
+                      "path":  ".agents/skills/improve-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "63b3966c6633265cc127a4ff267938561629e66a62dd9127d7eed2c28e836d85"
+                  },
+                  {
+                      "path":  ".agents/skills/production-readiness/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "cb7d9c5371a63321cddac86c4cb5d12d0a46f95a84549333ad6f56fdd7e0086a"
+                  },
+                  {
+                      "path":  ".agents/skills/project-planning/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "06184b5c0028fcf6937783f34e03f6858f127d010428bc3393285a0c4acf9a9d"
+                  },
+                  {
+                      "path":  ".agents/skills/project-resume/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "dcc4ca68d0186366fdf91dbf34c2a595db5973d3e4fcdaa0b9b4d59a1a399660"
+                  },
+                  {
+                      "path":  ".agents/skills/provider-onboarding/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6625000161fff9a8349636d292f950a438d04b6162b0139b559b47df5bdddb1b"
+                  },
+                  {
+                      "path":  ".agents/skills/provider-onboarding/references/cloudflare-brevo.txt",
+                      "mode":  "owned",
+                      "sha256":  "03956a680d7cd8a72733ca9c9057b2dabfc5d489354c3754d75b782b960c6ba2"
+                  },
+                  {
+                      "path":  ".agents/skills/quality-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "b8ac1dee78bc2ad23a65ce3b19e187a5738db6efb32fd2c65abce26fc7e15228"
+                  },
+                  {
+                      "path":  ".agents/skills/reference-ui-analysis/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "75ed09ef8b96b056f32873dbaa41eaa495146863d1b26b3b327b8f3d9f2b61d4"
+                  },
+                  {
+                      "path":  ".agents/skills/reference-ui-analysis/references/browser-layout-probe.js",
+                      "mode":  "owned",
+                      "sha256":  "6340da7322e4f3fea9e8347a3bd34f31ff3f4c42b2445b591423f460148be255"
+                  },
+                  {
+                      "path":  ".agents/skills/security-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "887d79b5e132181db358a18425fba8770df1a973c23d5403d66752c19114982f"
+                  },
+                  {
+                      "path":  ".agents/skills/sell-ready-website/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "09a6db28640a3a71d5c01d274e1c236dfb0031e7df18a5f38d0ac63f4caafc32"
+                  },
+                  {
+                      "path":  "CLAUDE.md",
+                      "mode":  "owned",
+                      "sha256":  "b1aa8d308b1acb4d6306c58430e58cf8d985e832140ce220b91852cb71f7457d"
+                  },
+                  {
+                      "path":  ".claude/skills/backend-engineering/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "152d1e1a844fe62524bbd7cdcdb57ab31aa7fdb39057eb3f715351009e3be835"
+                  },
+                  {
+                      "path":  ".claude/skills/browser-verification/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "9017a357d7e90c25be8dd10e0b28ac428151cf08a0aa196b61c99d37a2de972c"
+                  },
+                  {
+                      "path":  ".claude/skills/build-from-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "115ff51bd5462c339309ea6e5dbbecefe358560182587602de14106477302724"
+                  },
+                  {
+                      "path":  ".claude/skills/chrome-devtools/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "205b12b6f7030bf3e632fca761eb7caf9480279516e02633404a70f31834ce49"
+                  },
+                  {
+                      "path":  ".claude/skills/cinematic-web-motion/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6d089288888f596e326234c8945fbe782fc19a387d94af5813d09355a154f5ec"
+                  },
+                  {
+                      "path":  ".claude/skills/cloud-service-recovery/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "c9fb2220565ca5b94bcba3dc4c3adee6cfc73f39fd9d55af2af6ace2d7b8cca2"
+                  },
+                  {
+                      "path":  ".claude/skills/debugging/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "659b88bd3bd03be42f44d7587c9e16bd035f8a2b2b795a798edd841b0b71ed7b"
+                  },
+                  {
+                      "path":  ".claude/skills/deployment/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "0bee44c1bb795070e7372aa54e0ed19fcd567e92ed7c5a7901fa459ecf9ebb89"
+                  },
+                  {
+                      "path":  ".claude/skills/feature-development/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "f06338a71694d61e77b8b5cae8e548ef6db979b2002cf508df71f239f73a37e6"
+                  },
+                  {
+                      "path":  ".claude/skills/frontend-design/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "de9e4dd49974444f5fa04fedda601d00a375e043d378b1feeece14c15b8cb519"
+                  },
+                  {
+                      "path":  ".claude/skills/github-deploy-debug/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "02eb86e82e27626d20ab20449a318aaead93a6826debc19677c5f04b0d69364f"
+                  },
+                  {
+                      "path":  ".claude/skills/improve-prd/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "63b3966c6633265cc127a4ff267938561629e66a62dd9127d7eed2c28e836d85"
+                  },
+                  {
+                      "path":  ".claude/skills/production-readiness/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "cb7d9c5371a63321cddac86c4cb5d12d0a46f95a84549333ad6f56fdd7e0086a"
+                  },
+                  {
+                      "path":  ".claude/skills/project-planning/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "06184b5c0028fcf6937783f34e03f6858f127d010428bc3393285a0c4acf9a9d"
+                  },
+                  {
+                      "path":  ".claude/skills/project-resume/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "dcc4ca68d0186366fdf91dbf34c2a595db5973d3e4fcdaa0b9b4d59a1a399660"
+                  },
+                  {
+                      "path":  ".claude/skills/provider-onboarding/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "6625000161fff9a8349636d292f950a438d04b6162b0139b559b47df5bdddb1b"
+                  },
+                  {
+                      "path":  ".claude/skills/provider-onboarding/references/cloudflare-brevo.txt",
+                      "mode":  "owned",
+                      "sha256":  "03956a680d7cd8a72733ca9c9057b2dabfc5d489354c3754d75b782b960c6ba2"
+                  },
+                  {
+                      "path":  ".claude/skills/quality-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "b8ac1dee78bc2ad23a65ce3b19e187a5738db6efb32fd2c65abce26fc7e15228"
+                  },
+                  {
+                      "path":  ".claude/skills/reference-ui-analysis/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "75ed09ef8b96b056f32873dbaa41eaa495146863d1b26b3b327b8f3d9f2b61d4"
+                  },
+                  {
+                      "path":  ".claude/skills/reference-ui-analysis/references/browser-layout-probe.js",
+                      "mode":  "owned",
+                      "sha256":  "6340da7322e4f3fea9e8347a3bd34f31ff3f4c42b2445b591423f460148be255"
+                  },
+                  {
+                      "path":  ".claude/skills/security-audit/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "887d79b5e132181db358a18425fba8770df1a973c23d5403d66752c19114982f"
+                  },
+                  {
+                      "path":  ".claude/skills/sell-ready-website/SKILL.md",
+                      "mode":  "owned",
+                      "sha256":  "09a6db28640a3a71d5c01d274e1c236dfb0031e7df18a5f38d0ac63f4caafc32"
+                  },
+                  {
+                      "path":  ".cursor/rules/vibekit.mdc",
+                      "mode":  "owned",
+                      "sha256":  "deb85a8aa8da14144a68933e9362199cefc93ae68e8e108474c0f80752c59158"
+                  },
+                  {
+                      "path":  ".github/copilot-instructions.md",
+                      "mode":  "owned",
+                      "sha256":  "69efc08a28e80716756d68a8a887040e1b669e8df9da63b16b8cbde6200db34b"
+                  },
+                  {
+                      "path":  "design-inspire/79ec4bf629f27cf86e1cb630a6334643.mp4",
+                      "mode":  "asset",
+                      "sha256":  "a2aa623c3cc3b23b4a9495a071d4900f7b551459535078e166ff11e3ac48614b"
+                  },
+                  {
+                      "path":  "design-inspire/original-e315d0f9c9afd6f4122be00dd64755eb.mp4",
+                      "mode":  "asset",
+                      "sha256":  "3a7386e6f7c887c49535405f3fcf0e7b62e2483f13589353676206565e85577d"
+                  },
+                  {
+                      "path":  "design-inspire/README.md",
+                      "mode":  "asset",
+                      "sha256":  "7ebe820a0e91acebf55776b62ce35c57d0330fc4a2109ae8384c8ad950693543"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164623.png",
+                      "mode":  "asset",
+                      "sha256":  "f14e8705c869182c6e6800eee62f3285dec58cb7f68b82ea70d7b9fe26f770c1"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164641.png",
+                      "mode":  "asset",
+                      "sha256":  "333516c7021dc4a8870bd0ba7187dad3c331db21918ea3b8fb0894acce406d21"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164653.png",
+                      "mode":  "asset",
+                      "sha256":  "05575b4a203f25d09c7ae59baf541a63a530abeeb06cbb640a8b227583e655c1"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164714.png",
+                      "mode":  "asset",
+                      "sha256":  "04a95fefd338378fe0760337cd386be1e7973b30933d791640b43ab775e88a8f"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164737.png",
+                      "mode":  "asset",
+                      "sha256":  "9824add74dfcb6e93aa7c08a6e04c214f65974a71cc023428814af976452bf21"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164753.png",
+                      "mode":  "asset",
+                      "sha256":  "611640138f33e835099a19c33b5d64cfec300314736dc97818db1e53bdbd9693"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 164811.png",
+                      "mode":  "asset",
+                      "sha256":  "2907d5387842c0f01eb3e7eb84ff9695b3b8638f17357c60b15018602cc6e20b"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 165108.png",
+                      "mode":  "asset",
+                      "sha256":  "5fdebe4a6b5e89117334a99620825fbd2f7795602c34d7dc8a18d8d84b9c2f4b"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 165118.png",
+                      "mode":  "asset",
+                      "sha256":  "7f05cf9d0e156f7ba3e1df006854f9eaac2bea4303cae1cf301f0c7d86701e74"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 165126.png",
+                      "mode":  "asset",
+                      "sha256":  "34226685661900b10f7c917ad059752fe3fb971d6eb1dde212f921b7ab7f1442"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 165215.png",
+                      "mode":  "asset",
+                      "sha256":  "92e4e847b6ef93715eef45025fa5b9fcaea76d93ddfde7832acfbe6ad0c822e2"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 165257.png",
+                      "mode":  "asset",
+                      "sha256":  "3b76b24aa3aacc60c1efdc5585b2659ce14d46981d49ad3255115c637d3d9011"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 173328.png",
+                      "mode":  "asset",
+                      "sha256":  "332e9db42c0fc228e484a7ecf8027cd220e4ce8b43e2e66c6880b005dc5555fd"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 173336.png",
+                      "mode":  "asset",
+                      "sha256":  "116fb13c782f19040465ff2ccd26d287e15fe7bc4aab892f69d2f8ee2d9d4006"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-01 173415.png",
+                      "mode":  "asset",
+                      "sha256":  "15bf274a7377a222c778fab9853f04192f93987482c0c130560f14b4bdaa7854"
+                  },
+                  {
+                      "path":  "design-inspire/Screenshot 2026-09-23 071330.png",
+                      "mode":  "asset",
+                      "sha256":  "9dbb4a51686bad7e506533774428a226ee2945e79b25ce9a8c3d3fd59688359f"
+                  }
+              ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "mandimitra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MandiMitra — Farmer-to-buyer produce marketplace with real-time bidding, price intelligence, transporter load pooling, and Flutter Android app.",
+  "workspaces": [
+    "packages/domain",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=packages/domain && npm run build --workspace=apps/web && npm run build --workspace=apps/api",
+    "preview": "npm run start --workspace=apps/api",
+    "test": "npm run test --workspace=packages/domain && npm run test --workspace=apps/api",
+    "typecheck": "npm run typecheck --workspace=packages/domain && npm run typecheck --workspace=apps/api && npm run typecheck --workspace=apps/web",
+    "seed": "npm run seed --workspace=apps/api",
+    "seed:reset": "npm run seed:reset --workspace=apps/api",
+    "qa:visual": "node scripts/validation/visual-qa-audit.mjs --url http://localhost:8787",
+    "qa:gate": "node scripts/validation/check-quality.mjs --mode preview"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,21 @@
+# CLOUDFLARE & BREVO QUICK REFERENCE (When Selected by PRD.md)
+
+## Cloudflare Workers / Pages (`@opennextjs/cloudflare` + Wrangler)
+- **Strict PRD Lock**: When `PRD.md` / `PRD.txt` selects Cloudflare, deploy exclusively to Cloudflare (do not silently fall back to Vercel or Netlify). Always check `wrangler whoami` first.
+- **Next.js on Cloudflare Workers (`open-next.config.ts` + `wrangler.jsonc`)**:
+  - Enable `compatibility_flags: ["nodejs_compat", "global_fetch_strictly_public"]`, `assets: { directory: ".open-next/assets", binding: "ASSETS" }`, and `images: { unoptimized: true }` in `next.config.ts`.
+  - Keep the Worker gzipped bundle under Cloudflare Free Tier's `3 MiB` limit: exclude local-only WASM/Node DB engines (`@electric-sql/pglite`, `pg`) from Worker bundling, lazy-load heavy WebGL/3D (`next/dynamic(..., { ssr: false })`), and verify `.open-next/server-functions/default/handler.mjs` gzip size before `wrangler deploy`.
+- **Database & Runtime Safety in `workerd`**:
+  - Never cache a global TCP `pg.Pool` across requests (`workerd` rejects cross-request I/O); use stateless HTTP queries (e.g., `@neondatabase/serverless` `neon()`) and open request-scoped WebSocket `Client` transactions (`db.tx` closed cleanly in `finally`) for `SELECT ... FOR UPDATE` row locks.
+  - Never call `fs.readFileSync()` schema loaders or `setInterval()` background timers inside Workers, and always read `process.env.*` secrets inside request handlers (never cached at module top level).
+- **Secrets & Public Origins**:
+  - Store sensitive values (`DATABASE_URL`, `AUTH_SECRET`, `BREVO_API_KEY`, `JOB_SECRET`, `CRON_SECRET`) via `wrangler secret put`—never in git, `wrangler.jsonc`, or client bundles.
+  - Put non-secret runtime origins (`NEXT_PUBLIC_SITE_URL`) in `wrangler.jsonc` `vars` once the `*.workers.dev` or custom domain is known, rebuild, and redeploy so SSR links/OAuth/QR match.
+  - For Pages projects: choose Git integration vs. Direct Upload (`wrangler pages deploy`) early, as Direct Upload projects cannot convert to Git integration later.
+
+## Brevo (Transactional Email)
+- Prefer Brevo HTTP API (`POST https://api.brevo.com/v3/smtp/email` with `api-key` header) on serverless/edge runtimes, or SMTP relay where appropriate.
+- Dashboard paths:
+  - Verify Sender: **Settings > Senders, Domains, IPs > Senders > Add a sender**.
+  - API Key: **Settings > SMTP & API > API Keys & MCP > Generate API key**.
+- Ask the owner for at most one setup step at a time and test delivery to an authorized address.
